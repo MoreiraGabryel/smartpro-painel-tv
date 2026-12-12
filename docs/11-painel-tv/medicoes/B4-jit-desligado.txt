@@ -1,0 +1,12 @@
+rotulo=B4-jit-desligado extras=[--es yaml 'prefs: {javascript.options.baselinejit: false, javascript.options.ion: false}'] inicio=09:08:57
+frames_unicos=327 janela_frames_s=87,617 fps=3,72
+cpu_janela usr=36,9 sys=16,6 idle=46,5
+memAvail_min_MB=1022 memAvail_fim_MB=1023
+temp_max_C=70,775 temp_fim_C=70,775
+rss_pacote_MB_e_procs(fim)=1097 6
+layer_buffer_ativo(SurfaceView): activeBuffer=[1280x 720
+painel_do_dono_http=200
+logcat_relevante:
+12-12 09:08:58.029 26135 26135 D GeckoDebugConfig: Adding prefs from debug config: {javascript.options.baselinejit=false, javascript.options.ion=false}
+12-12 09:08:58.457 26135 26135 I TVPT    : ONLINE 1797077338457
+fim=09:10:28

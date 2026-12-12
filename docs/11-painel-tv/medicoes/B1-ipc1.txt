@@ -1,0 +1,12 @@
+rotulo=B1-ipc1 extras=[--es yaml 'prefs: {dom.ipc.processCount: 1}'] inicio=09:00:44
+frames_unicos=345 janela_frames_s=87,417 fps=3,94
+cpu_janela usr=36,3 sys=16,3 idle=47,4
+memAvail_min_MB=1006 memAvail_fim_MB=1008
+temp_max_C=67,859 temp_fim_C=67,859
+rss_pacote_MB_e_procs(fim)=1117 6
+layer_buffer_ativo(SurfaceView): activeBuffer=[1280x 720
+painel_do_dono_http=200
+logcat_relevante:
+12-12 09:00:44.491 13123 13123 D GeckoDebugConfig: Adding prefs from debug config: {dom.ipc.processCount=1}
+12-12 09:00:44.883 13123 13123 I TVPT    : ONLINE 1797076844883
+fim=09:02:14

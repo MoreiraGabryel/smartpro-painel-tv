@@ -1,0 +1,12 @@
+rotulo=B5-webrender-software extras=[--es yaml 'prefs: {gfx.webrender.software: true}'] inicio=09:10:31
+frames_unicos=886 janela_frames_s=71,300 fps=12,41
+cpu_janela usr=49,4 sys=13,6 idle=36,9
+memAvail_min_MB=1176 memAvail_fim_MB=1178
+temp_max_C=72,233 temp_fim_C=71,828
+rss_pacote_MB_e_procs(fim)=934 6
+layer_buffer_ativo(SurfaceView): activeBuffer=[1280x 720
+painel_do_dono_http=200
+logcat_relevante:
+12-12 09:10:32.179 26868 26868 D GeckoDebugConfig: Adding prefs from debug config: {gfx.webrender.software=true}
+12-12 09:10:32.645 26868 26868 I TVPT    : ONLINE 1797077432644
+fim=09:12:03

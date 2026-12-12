@@ -1,0 +1,273 @@
+Libraries NOT loaded:
+Libraries loaded:
+ Library pre_processing
+  path: /vendor/lib/soundfx/libaudiopreprocessing.so
+  Noise Suppression / The Android Open Source Project
+    UUID: c06c8400-8e06-11e0-9cb6-0002a5d5c51b
+    TYPE: 58b4b260-8e06-11e0-aa8e-0002a5d5c51b
+    apiVersion: 00020000
+    flags: 00000203
+  Acoustic Echo Canceler / The Android Open Source Project
+    UUID: bb392ec0-8d4d-11e0-a896-0002a5d5c51b
+    TYPE: 7b491460-8d4d-11e0-bd61-0002a5d5c51b
+    apiVersion: 00020000
+    flags: 00000203
+ Library dynamics_processing
+  path: /vendor/lib/soundfx/libdynproc.so
+  Dynamics Processing / The Android Open Source Project
+    UUID: e0e6539b-1781-7261-676f-6d7573696340
+    TYPE: 7261676f-6d75-7369-6364-28e2fd3ac39e
+    apiVersion: 00020000
+    flags: 00000050
+ Library loudness_enhancer
+  path: /vendor/lib/soundfx/libldnhncr.so
+  Loudness Enhancer / The Android Open Source Project
+    UUID: fa415329-2034-4bea-b5dc-5b381c8d1e2c
+    TYPE: fe3199be-aed0-413f-87bb-11260eb63cf1
+    apiVersion: 00020000
+    flags: 00000008
+ Library downmix
+  path: /vendor/lib/soundfx/libdownmix.so
+  Multichannel Downmix To Stereo / The Android Open Source Project
+    UUID: 93f04452-e4fe-41cc-91f9-e475b6d1d69f
+    TYPE: 381e49cc-a858-4aa2-87f6-e8388e7601b2
+    apiVersion: 00020000
+    flags: 00000008
+ Library visualizer
+  path: /vendor/lib/soundfx/libvisualizer.so
+  Visualizer / The Android Open Source Project
+    UUID: d069d9e0-8329-11df-9168-0002a5d5c51b
+    TYPE: e46b26a0-dddd-11db-8afd-0002a5d5c51b
+    apiVersion: 00020000
+    flags: 00000008
+ Library reverb
+  path: /vendor/lib/soundfx/libreverbwrapper.so
+  Insert Preset Reverb / NXP Software Ltd.
+    UUID: 172cdf00-a3bc-11df-a72f-0002a5d5c51b
+    TYPE: 47382d60-ddd8-11db-bf3a-0002a5d5c51b
+    apiVersion: 00020000
+    flags: 00000048
+  Auxiliary Preset Reverb / NXP Software Ltd.
+    UUID: f29a1400-a3bb-11df-8ddc-0002a5d5c51b
+    TYPE: 47382d60-ddd8-11db-bf3a-0002a5d5c51b
+    apiVersion: 00020000
+    flags: 00000001
+  Insert Environmental Reverb / NXP Software Ltd.
+    UUID: c7a511a0-a3bb-11df-860e-0002a5d5c51b
+    TYPE: c2e5d5f0-94bd-4763-9cac-4e234d06839e
+    apiVersion: 00020000
+    flags: 00000048
+  Auxiliary Environmental Reverb / NXP Software Ltd.
+    UUID: 4a387fc0-8ab3-11df-8bad-0002a5d5c51b
+    TYPE: c2e5d5f0-94bd-4763-9cac-4e234d06839e
+    apiVersion: 00020000
+    flags: 00000001
+ Library bundle
+  path: /vendor/lib/soundfx/libbundlewrapper.so
+  Volume / NXP Software Ltd.
+    UUID: 119341a0-8469-11df-81f9-0002a5d5c51b
+    TYPE: 09e8ede0-ddde-11db-b4f6-0002a5d5c51b
+    apiVersion: 00020000
+    flags: 00000050
+  Equalizer / NXP Software Ltd.
+    UUID: ce772f20-847d-11df-bb17-0002a5d5c51b
+    TYPE: 0bed4300-ddd6-11db-8f34-0002a5d5c51b
+    apiVersion: 00020000
+    flags: 00000048
+  Virtualizer / NXP Software Ltd.
+    UUID: 1d4033c0-8557-11df-9f2d-0002a5d5c51b
+    TYPE: 37cc2c00-dddd-11db-8577-0002a5d5c51b
+    apiVersion: 00020000
+    flags: 00000250
+  Dynamic Bass Boost / NXP Software Ltd.
+    UUID: 8631f300-72e2-11df-b57e-0002a5d5c51b
+    TYPE: 0634f220-ddd4-11db-a0fc-0002a5d5c51b
+    apiVersion: 00020000
+    flags: 00000248
+XML effect configuration loaded successfully.
+Clients:
+  pid: 8009
+  pid: 17446
+Notification Clients:
+  pid: 8009
+  pid: 17401
+  pid: 17446
+Global session refs:
+  session   pid count
+        9 17446     1
+       17 17446     1
+       25 17446     1
+       33  8009     1
+Hardware status: 0
+Standby Time mSec: 3000
+
+Output thread 0xf719b200, name AudioOut_D, tid 17505, type 0 (MIXER):
+  I/O handle: 13
+  Standby: no
+  Sample rate: 44100 Hz
+  HAL frame count: 960
+  HAL format: 0x1 (AUDIO_FORMAT_PCM_16_BIT)
+  HAL buffer size: 3840 bytes
+  Channel count: 2
+  Channel mask: 0x00000003 (front-left, front-right)
+  Processing format: 0x1 (AUDIO_FORMAT_PCM_16_BIT)
+  Processing frame size: 4 bytes
+  Pending config events: none
+  Output device: 0x2 (AUDIO_DEVICE_OUT_SPEAKER)
+  Input device: 0 (AUDIO_DEVICE_NONE)
+  Audio source: 0 (AUDIO_SOURCE_DEFAULT)
+  Timestamp stats: n=0 disc=0 cold=0 nRdy=0 err=1264 jitterMs(unavail) localSR(nan, nan) correctedJitterMs(unavail)
+  Timestamp corrected: no
+  Last write occurred (msecs): 23
+  Process time ms stats: ave=0.981069 std=0.650655 min=0.52525 max=6.39038
+  Hal write jitter ms stats: ave=-0.0148618 std=1.13665 min=-19.1265 max=13.6689
+  Master mute: off
+  Normal frame count: 960
+  Total writes: 939
+  Delayed writes: 0
+  Blocked in write: yes
+  Suspend count: 0
+  Sink buffer : 0xf714a000
+  Mixer buffer: 0xf714b000
+  Effect buffer: 0xf71ec000
+  Fast track availMask=0xfe
+  Standby delay ns=3000000000
+  AudioStreamOut: 0xf7127d10 flags 0x2 (AUDIO_OUTPUT_FLAG_PRIMARY)
+  Frames written: 901440
+  Suspended frames: 0
+  Hal stream dump:
+      Signal power history:
+       12-12 10:12:42.805: [  -96.0  -95.5  -96.2  -53.3  -94.1 ] sum(-16.9)
+       12-12 10:12:43.329: [  -97.5  -95.6  -96.3  -53.3  -70.7 ] sum(-16.8)
+       12-12 10:12:43.634: [ -102.0  -95.6  -95.8  -96.3  -70.1  -94.1 ] sum(-33.6)
+       12-12 10:12:44.134: [ -102.2  -95.6  -95.7  -96.4  -70.0  -94.1 ] sum(-33.5)
+       12-12 10:12:44.483: [  -98.1  -95.8  -96.0  -53.3  -70.3 ] sum(-16.8)
+       12-12 10:12:44.874: [ -100.5  -95.2  -96.0  -96.8  -70.2  -99.2 ] sum(-33.7)
+       12-12 10:12:47.530: [  -97.8  -95.6  -96.2  -53.3  -70.6 ] sum(-16.8)
+       12-12 10:12:48.031: [  -97.9  -95.6  -95.8  -53.3  -70.4  -93.4  -53.3  -70.1  -94.1 ] sum(-13.8)
+       12-12 10:12:48.684: [ -102.2  -95.6  -95.7  -96.3  -70.1  -94.1 ] sum(-33.6)
+       12-12 10:21:45.415: [  -29.4  -26.9  -27.1  -27.0  -26.8  -26.9  -27.1  -27.0  -27.2  -27.2
+       12-12 10:21:45.916:    -26.9  -26.7  -27.1  -27.1  -26.9  -26.9  -27.2  -27.1  -27.1  -27.2
+       12-12 10:21:46.417:    -26.9  -26.7  -27.1  -27.1  -26.9  -27.1  -27.3  -27.0  -26.9  -27.1
+       12-12 10:21:46.917:    -26.9  -26.8  -26.9  -27.1  -27.0  -27.2  -27.3  -26.9  -26.6  -27.0
+       12-12 10:21:47.418:    -27.1  -26.8  -26.9  -27.2  -27.0  -27.0  -27.2  -26.9  -26.6  -27.0
+       12-12 10:21:47.919:    -27.1  -26.8  -27.0  -27.3  -27.0  -26.8  -27.1  -26.9  -26.8  -26.9
+       12-12 10:21:48.419:    -27.0  -26.9  -27.1  -27.3  -26.9  -26.6  -27.0  -27.1  -26.8  -26.9
+       12-12 10:21:48.920:    -27.2  -27.0  -27.0  -27.2  -26.8  -26.6  -27.0  -27.1  -26.8  -27.1
+       12-12 10:21:49.421:    -27.3  -26.9  -26.7  -27.0  -26.9  -26.7  -26.9  -27.0  -26.9  -27.0
+       12-12 10:21:49.921:    -27.3  -26.9  -26.5  -26.9  -27.7  -36.0  -50.7  -54.1  -60.0  -63.4
+       12-12 10:21:50.422:    -63.5  -63.3  -68.7 ] sum(29.2)
+       12-12 10:21:50.661: [  -64.3  -62.7  -63.4  -63.4  -65.4  -50.5  -51.5  -55.6  -62.3  -62.9
+       12-12 10:21:51.162:    -63.0  -63.3  -29.3  -26.6  -26.6  -26.4  -26.8  -27.0  -26.7  -26.7
+       12-12 10:21:51.663:    -26.9  -26.6  -26.7  -27.0  -26.7  -26.7  -27.0  -26.8  -26.5  -26.4
+       12-12 10:21:52.164:    -26.7  -26.6  -26.7  -27.0  -26.9  -26.8  -26.8  -27.0  -26.7  -26.6
+       12-12 10:21:52.664:    -27.0  -26.7  -26.3  -26.6  -26.8  -26.6  -26.6  -26.8  -26.6  -26.7
+       12-12 10:21:53.165:    -27.1  -26.8  -26.7  -26.9  -27.0  -26.8  -26.4  -26.5  -26.4  -26.6
+       12-12 10:21:53.666:    -26.8  -26.8  -26.8  -26.8  -26.5  -26.4  -26.5  -26.9  -26.7  -26.6
+       12-12 10:21:54.167:    -26.9  -26.6  -26.6  -26.4  -26.4  -26.3  -26.5  -26.8  -26.7  -26.6
+       12-12 10:21:54.667:    -26.7  -26.9  -26.5  -26.6  -26.7  -26.6  -26.7  -26.8  -26.8  -26.8
+       12-12 10:21:55.168:    -26.7  -26.8  -26.7  -26.6  -26.8  -26.9  -26.6  -26.8  -27.1  -27.0
+       12-12 10:21:55.668:    -26.6  -26.5  -26.5  -26.6  -26.9  -26.8  -27.1  -34.9  -45.3  -45.4
+       12-12 10:21:56.169:    -45.2  -41.9  -41.5  -42.9  -45.7  -36.8
+
+    -18.7 -|                                                                                   |
+    -26.3 -|***************************************************************************        |            ***********************************************************************************************
+    -33.9 -|                                                                           *       |                                                                                                           *
+    -41.5 -|                                                                                   |                                                                                                            * ****
+    -49.1 -|                                                                            *      |     **                                                                                                      *    *
+    -56.7 -|                                                                             **    |       *
+    -64.2 -|                                                                               *** |*****   ****
+    -71.8 -|                                                                                  *|
+    -79.4 -|                                                                                   |
+    -87.0 -|                                                                                   |
+    -94.6 -|                                                                                   |
+   -102.2 -|                                                                                   |
+   -109.8 -|                                                                                   |
+   -117.4 -|                                                                                   |
+           |________________________________________________________________________________________________________________________________________________________________________________________________________
+
+
+  Thread throttle time (msecs): 19
+  AudioMixer tracks: 55 56 57 58 
+  Master mono: off
+  Master balance: 0.000000 (balance 0 channelCount 2 volumes: 1 1)
+  No FastMixer
+  Stream volumes in dB: 0:0, 1:-6, 2:0, 3:-1.2, 4:0, 5:0, 6:-inf, 7:-6, 8:-7.2, 9:0, 10:-6.9, 11:0, 12:0
+  Normal mixer raw underrun counters: partial=0 empty=0
+  4 Tracks of which 1 are active
+    Type     Id Active Client Session Port Id S  Flags   Format Chn mask  SRate ST Usg CT  G db  L dB  R dB  VS dB   Server FrmCnt  FrmRdy F Underruns  Flushed   Latency
+       S     55     no  17446       9       7 S  0x601 00000001 00000003  44100  1   d  4   -32  -inf  -inf     0  00011910   8994       0 f         0        0   unavail
+       S     56     no  17446      17       8 S  0x601 00000001 00000003  44100  1   d  4   -32  -inf  -inf     0  00002322   8994       0 f         0        0   unavail
+       S     57     no  17446      25       9 S  0x601 00000001 00000003  44100  1   d  4   -32  -inf  -inf     0  00004644   8994       0 f         0        0   unavail
+             58    yes   8009      33      10 A  0x000 00000005 00000003  44100  3   1  0  -1.2     0     0     0  00079A40   1924    1854 A         0        0   unavail
+  0 Effect Chains
+  Local log:
+   12-12 09:21:28.231 CFG_EVENT_CREATE_AUDIO_PATCH: old device 0x2 (AUDIO_DEVICE_OUT_SPEAKER) new device 0x2 (AUDIO_DEVICE_OUT_SPEAKER)
+   12-12 10:12:42.639 CFG_EVENT_CREATE_AUDIO_PATCH: old device 0x2 (AUDIO_DEVICE_OUT_SPEAKER) new device 0x2 (AUDIO_DEVICE_OUT_SPEAKER)
+   12-12 10:12:42.746 AT::add       (0xf7137300)    S     55     no  17446       9       7 A  0x000 00000001 00000003  44100  1   d  4  -inf    -6    -6     0  00000000   8994    8994 F         0        0       new
+   12-12 10:12:43.025 AT::remove    (0xf7137300)    S     55     no  17446       9       7 S  0x601 00000001 00000003  44100  1   d  4   -32  -inf  -inf     0  00002322   8994       0 f         0        0   unavail
+   12-12 10:12:43.330 CFG_EVENT_CREATE_AUDIO_PATCH: old device 0x2 (AUDIO_DEVICE_OUT_SPEAKER) new device 0x2 (AUDIO_DEVICE_OUT_SPEAKER)
+   12-12 10:12:43.333 AT::add       (0xf7137300)    S     55     no  17446       9       7 A  0x201 00000001 00000003  44100  1   d  4   -32    -6    -6     0  00002322   8994       0 F         0        0   unavail
+   12-12 10:12:43.591 AT::remove    (0xf7137300)    S     55     no  17446       9       7 S  0x601 00000001 00000003  44100  1   d  4   -32  -inf  -inf     0  00004644   8994       0 f         0        0   unavail
+   12-12 10:12:43.638 CFG_EVENT_CREATE_AUDIO_PATCH: old device 0x2 (AUDIO_DEVICE_OUT_SPEAKER) new device 0x2 (AUDIO_DEVICE_OUT_SPEAKER)
+   12-12 10:12:43.640 AT::add       (0xf7137300)    S     55     no  17446       9       7 A  0x201 00000001 00000003  44100  1   d  4   -32    -6    -6     0  00004644   8994       0 F         0        0   unavail
+   12-12 10:12:43.917 AT::remove    (0xf7137300)    S     55     no  17446       9       7 S  0x601 00000001 00000003  44100  1   d  4   -32  -inf  -inf     0  00006966   8994       0 f         0        0   unavail
+   12-12 10:12:44.158 CFG_EVENT_CREATE_AUDIO_PATCH: old device 0x2 (AUDIO_DEVICE_OUT_SPEAKER) new device 0x2 (AUDIO_DEVICE_OUT_SPEAKER)
+   12-12 10:12:44.159 AT::add       (0xf7137300)    S     55     no  17446       9       7 A  0x201 00000001 00000003  44100  1   d  4   -32    -6    -6     0  00006966   8994       0 F         0        0   unavail
+   12-12 10:12:44.418 AT::remove    (0xf7137300)    S     55     no  17446       9       7 S  0x601 00000001 00000003  44100  1   d  4   -32  -inf  -inf     0  00008C88   8994       0 f         0        0   unavail
+   12-12 10:12:44.466 CFG_EVENT_CREATE_AUDIO_PATCH: old device 0x2 (AUDIO_DEVICE_OUT_SPEAKER) new device 0x2 (AUDIO_DEVICE_OUT_SPEAKER)
+   12-12 10:12:44.467 AT::add       (0xf7137300)    S     55     no  17446       9       7 A  0x201 00000001 00000003  44100  1   d  4   -32    -6    -6     0  00008C88   8994       0 F         0        0   unavail
+   12-12 10:12:44.744 AT::remove    (0xf7137300)    S     55     no  17446       9       7 S  0x601 00000001 00000003  44100  1   d  4   -32  -inf  -inf     0  0000AFAA   8994       0 f         0        0   unavail
+   12-12 10:12:44.881 CFG_EVENT_CREATE_AUDIO_PATCH: old device 0x2 (AUDIO_DEVICE_OUT_SPEAKER) new device 0x2 (AUDIO_DEVICE_OUT_SPEAKER)
+   12-12 10:12:44.882 AT::add       (0xf7137300)    S     55     no  17446       9       7 A  0x201 00000001 00000003  44100  1   d  4   -32    -6    -6     0  0000AFAA   8994       0 F         0        0   unavail
+   12-12 10:12:45.158 AT::remove    (0xf7137300)    S     55     no  17446       9       7 S  0x601 00000001 00000003  44100  1   d  4   -32  -inf  -inf     0  0000D2CC   8994       0 f         0        0   unavail
+   12-12 10:12:47.516 CFG_EVENT_CREATE_AUDIO_PATCH: old device 0x2 (AUDIO_DEVICE_OUT_SPEAKER) new device 0x2 (AUDIO_DEVICE_OUT_SPEAKER)
+   12-12 10:12:47.518 AT::add       (0xf7137300)    S     55     no  17446       9       7 A  0x201 00000001 00000003  44100  1   d  4   -32    -6    -6     0  0000D2CC   8994       0 F         0        0   unavail
+   12-12 10:12:47.792 AT::remove    (0xf7137300)    S     55     no  17446       9       7 S  0x601 00000001 00000003  44100  1   d  4   -32  -inf  -inf     0  0000F5EE   8994       0 f         0        0   unavail
+   12-12 10:12:48.014 CFG_EVENT_CREATE_AUDIO_PATCH: old device 0x2 (AUDIO_DEVICE_OUT_SPEAKER) new device 0x2 (AUDIO_DEVICE_OUT_SPEAKER)
+   12-12 10:12:48.020 AT::add       (0xf7137300)    S     55     no  17446       9       7 A  0x201 00000001 00000003  44100  1   d  4   -32    -6    -6     0  0000F5EE   8994       0 F         0        0   unavail
+   12-12 10:12:48.144 AT::add       (0xf7137600)    S     56     no  17446      17       8 A  0x000 00000001 00000003  44100  1   d  4  -inf    -6    -6     0  00000000   8994    8994 F         0        0       new
+   12-12 10:12:48.194 AT::add       (0xf7137900)    S     57     no  17446      25       9 A  0x000 00000001 00000003  44100  1   d  4  -inf    -6    -6     0  00000000   8994    8994 F         0        0       new
+   12-12 10:12:48.292 AT::remove    (0xf7137300)    S     55     no  17446       9       7 S  0x601 00000001 00000003  44100  1   d  4   -32  -inf  -inf     0  00011910   8994       0 f         0        0   unavail
+   12-12 10:12:48.423 AT::remove    (0xf7137600)    S     56     no  17446      17       8 S  0x601 00000001 00000003  44100  1   d  4   -32  -inf  -inf     0  00002322   8994       0 f         0        0   unavail
+   12-12 10:12:48.467 AT::remove    (0xf7137900)    S     57     no  17446      25       9 S  0x601 00000001 00000003  44100  1   d  4   -32  -inf  -inf     0  00002322   8994       0 f         0        0   unavail
+   12-12 10:12:48.688 CFG_EVENT_CREATE_AUDIO_PATCH: old device 0x2 (AUDIO_DEVICE_OUT_SPEAKER) new device 0x2 (AUDIO_DEVICE_OUT_SPEAKER)
+   12-12 10:12:48.690 AT::add       (0xf7137900)    S     57     no  17446      25       9 A  0x201 00000001 00000003  44100  1   d  4   -32    -6    -6     0  00002322   8994       0 F         0        0   unavail
+   12-12 10:12:48.967 AT::remove    (0xf7137900)    S     57     no  17446      25       9 S  0x601 00000001 00000003  44100  1   d  4   -32  -inf  -inf     0  00004644   8994       0 f         0        0   unavail
+   12-12 10:21:45.186 CFG_EVENT_CREATE_AUDIO_PATCH: old device 0x2 (AUDIO_DEVICE_OUT_SPEAKER) new device 0x2 (AUDIO_DEVICE_OUT_SPEAKER)
+   12-12 10:21:45.197 AT::add       (0xf7137c00)          58     no   8009      33      10 A  0x000 00000005 00000003  44100  3   1  0  -inf     0     0     0  00000000   1924       0 f         0        0       new
+
+USB audio module:
+  No output streams.
+
+  No input streams.
+
+Reroute submix audio module:
+ route[0] rate in=0 out=0, addr=[]
+ route[1] rate in=0 out=0, addr=[]
+ route[2] rate in=0 out=0, addr=[]
+ route[3] rate in=0 out=0, addr=[]
+ route[4] rate in=0 out=0, addr=[]
+ route[5] rate in=0 out=0, addr=[]
+ route[6] rate in=0 out=0, addr=[]
+ route[7] rate in=0 out=0, addr=[]
+ route[8] rate in=0 out=0, addr=[]
+ route[9] rate in=48000 out=48000, addr=[]
+
+Rejected setParameters:
+
+App setParameters:
+
+System setParameters:
+    12-12 09:21:41.243 UID  1000, 1 KVP received: A2dpSuspended=false
+    12-12 09:21:41.248 UID  1000, 1 KVP received: BT_SCO=off
+    12-12 09:21:41.340 UID  1000, 1 KVP received: A2dpSuspended=false
+    12-12 09:21:41.342 UID  1000, 1 KVP received: BT_SCO=off
+    12-12 09:22:00.079 UID  1000, 1 KVP received: mediasw.sft.rawdata=PCM
+    12-12 09:22:00.087 UID  1000, 1 KVP received: audio_devices_out_active=AUDIO_CODEC,AUDIO_CODEC
+    12-12 09:22:00.126 UID  1000, 1 KVP received: mediasw.sft.rawdata=PCM
+    12-12 09:22:00.133 UID  1000, 1 KVP received: audio_devices_in_active=AUDIO_CODEC
+    12-12 09:22:00.437 UID  1000, 1 KVP received: mediasw.sft.rawdata=PCM
+    12-12 09:22:00.442 UID  1000, 1 KVP received: audio_devices_out_active=AUDIO_CODEC,AUDIO_CODEC
+    12-12 10:12:14.910 UID  1000, 1 KVP received: mediasw.sft.rawdata=PCM
+    12-12 10:12:14.915 UID  1000, 1 KVP received: audio_devices_out_active=AUDIO_CODEC,AUDIO_HDMI

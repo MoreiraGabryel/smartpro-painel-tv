@@ -1,0 +1,12 @@
+rotulo=B2-layers-sem-aceleracao extras=[--es yaml 'prefs: {layers.acceleration.disabled: true}'] inicio=09:02:21
+frames_unicos=889 janela_frames_s=70,933 fps=12,52
+cpu_janela usr=48,2 sys=13,8 idle=38,0
+memAvail_min_MB=1173 memAvail_fim_MB=1176
+temp_max_C=69,398 temp_fim_C=69,398
+rss_pacote_MB_e_procs(fim)=960 6
+layer_buffer_ativo(SurfaceView): activeBuffer=[1280x 720
+painel_do_dono_http=200
+logcat_relevante:
+12-12 09:02:22.256 13879 13879 D GeckoDebugConfig: Adding prefs from debug config: {layers.acceleration.disabled=true}
+12-12 09:02:22.645 13879 13879 I TVPT    : ONLINE 1797076942645
+fim=09:03:53

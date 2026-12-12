@@ -1,0 +1,12 @@
+rotulo=B3-canvas-sem-aceleracao extras=[--es yaml 'prefs: {gfx.canvas.accelerated: false}'] inicio=09:03:57
+frames_unicos=888 janela_frames_s=70,117 fps=12,65
+cpu_janela usr=49,2 sys=13,5 idle=37,3
+memAvail_min_MB=1157 memAvail_fim_MB=1160
+temp_max_C=71,504 temp_fim_C=70,451
+rss_pacote_MB_e_procs(fim)=997 6
+layer_buffer_ativo(SurfaceView): activeBuffer=[1280x 720
+painel_do_dono_http=200
+logcat_relevante:
+12-12 09:03:57.475 17427 17427 D GeckoDebugConfig: Adding prefs from debug config: {gfx.canvas.accelerated=false}
+12-12 09:03:57.861 17427 17427 I TVPT    : ONLINE 1797077037861
+fim=09:05:28

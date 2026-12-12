@@ -1,0 +1,12 @@
+rotulo=B6-frame-rate-30 extras=[--es yaml 'prefs: {layout.frame_rate: 30}'] inicio=09:12:07
+frames_unicos=342 janela_frames_s=87,633 fps=3,89
+cpu_janela usr=34,6 sys=14,5 idle=50,9
+memAvail_min_MB=876 memAvail_fim_MB=887
+temp_max_C=72,071 temp_fim_C=72,071
+rss_pacote_MB_e_procs(fim)=1127 6
+layer_buffer_ativo(SurfaceView): activeBuffer=[1280x 720
+painel_do_dono_http=200
+logcat_relevante:
+12-12 09:12:07.694 30498 30498 D GeckoDebugConfig: Adding prefs from debug config: {layout.frame_rate=30}
+12-12 09:12:09.026 30498 30498 I TVPT    : ONLINE 1797077529026
+fim=09:13:38

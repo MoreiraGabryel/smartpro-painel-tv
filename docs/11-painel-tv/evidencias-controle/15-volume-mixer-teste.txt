@@ -1,0 +1,17 @@
+== [A] tocando, volume inicial
+   track (id active client, G dB...): 60 yes 8009 3 1 0
+   stream volumes dB: 3:0
+   streamVolume:15
+== [B] VOLUME_DOWN x3 (tocando)
+   track (id active client, G dB...): 60 yes 8009 3 1 0
+   stream volumes dB: 3:-3.5
+   streamVolume:12
+== [C] VOLUME_UP x3 (tocando)
+   track (id active client, G dB...): 60 yes 8009 3 1 0
+   stream volumes dB: 3:0
+   streamVolume:15
+== [D] pausa
+  3 Tracks of which 0 are active
+== [E] restaura media volume 15
+Muted: false
+streamVolume:15

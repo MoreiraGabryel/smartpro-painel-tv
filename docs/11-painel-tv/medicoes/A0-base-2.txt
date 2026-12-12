@@ -1,0 +1,11 @@
+rotulo=A0-base-2 extras=[] inicio=09:05:38
+frames_unicos=347 janela_frames_s=87,767 fps=3,94
+cpu_janela usr=36,6 sys=16,7 idle=46,8
+memAvail_min_MB=1021 memAvail_fim_MB=1024
+temp_max_C=70,613 temp_fim_C=68,588
+rss_pacote_MB_e_procs(fim)=1113 6
+layer_buffer_ativo(SurfaceView): activeBuffer=[1280x 720
+painel_do_dono_http=200
+logcat_relevante:
+12-12 09:05:38.764 21365 21365 I TVPT    : ONLINE 1797077138764
+fim=09:07:08

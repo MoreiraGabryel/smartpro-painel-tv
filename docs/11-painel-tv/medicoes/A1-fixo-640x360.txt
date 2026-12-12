@@ -1,0 +1,12 @@
+rotulo=A1-fixo-640x360 extras=[--ei fw 640 --ei fh 360] inicio=08:55:36
+frames_unicos=370 janela_frames_s=87,233 fps=4,23
+cpu_janela usr=35,3 sys=17,0 idle=47,7
+memAvail_min_MB=869 memAvail_fim_MB=919
+temp_max_C=66,32 temp_fim_C=65,51
+rss_pacote_MB_e_procs(fim)=1156 6
+layer_buffer_ativo(SurfaceView): activeBuffer=[ 640x 360
+painel_do_dono_http=200
+logcat_relevante:
+12-12 08:55:37.129 10192 10192 I TVPT    : FIXED_SURFACE 640x360
+12-12 08:55:37.130 10192 10192 I TVPT    : ONLINE 1797076537130
+fim=08:57:06

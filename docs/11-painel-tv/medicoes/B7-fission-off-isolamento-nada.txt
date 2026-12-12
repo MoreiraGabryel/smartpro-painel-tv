@@ -1,0 +1,11 @@
+rotulo=B7-fission-off-isolamento-nada extras=[--es fission false --ei iso 0] inicio=09:13:41
+frames_unicos=327 janela_frames_s=88,200 fps=3,70
+cpu_janela usr=37,6 sys=17,1 idle=45,3
+memAvail_min_MB=1022 memAvail_fim_MB=1037
+temp_max_C=72,719 temp_fim_C=71,585
+rss_pacote_MB_e_procs(fim)=954 5
+layer_buffer_ativo(SurfaceView): activeBuffer=[1280x 720
+painel_do_dono_http=200
+logcat_relevante:
+12-12 09:13:42.284 31249 31249 I TVPT    : ONLINE 1797077622284
+fim=09:15:12

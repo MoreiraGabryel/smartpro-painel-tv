@@ -1,0 +1,12 @@
+rotulo=F1-final-default extras=[] inicio=09:18:18
+frames_unicos=888 janela_frames_s=71,900 fps=12,34
+cpu_janela usr=48,8 sys=13,0 idle=38,2
+memAvail_min_MB=1158 memAvail_fim_MB=1161
+temp_max_C=74,663 temp_fim_C=73,772
+rss_pacote_MB_e_procs(fim)=950 6
+layer_buffer_ativo(SurfaceView): activeBuffer=[1280x 720
+painel_do_dono_http=200
+logcat_relevante:
+12-12 09:18:19.038  7584  7584 D GeckoDebugConfig: Adding prefs from debug config: {layers.acceleration.disabled=true}
+12-12 09:18:19.523  7584  7584 I TVPT    : ONLINE 1797077899523
+fim=09:19:50
