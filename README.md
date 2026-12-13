@@ -26,6 +26,7 @@ Se você tem a mesma caixa (ou outra com o mesmo SoC), os documentos e os limite
 | [`app/`](app/) | Código-fonte e script de build do APK "Painel Time" |
 | [`LIMITACOES.md`](LIMITACOES.md) | O que **não** funciona, o que não foi provado e riscos |
 | [`evidencias/`](evidencias/) | Capturas de tela |
+| [`reiniciar-paineis.sh`](reiniciar-paineis.sh) | Build e reinício do painel no PC e do app na TV depois de uma mudança |
 
 ## Resumo do aparelho
 - Allwinner **H313** (4× Cortex-A53), GPU Mali-G31, **2 GB RAM**, eMMC ~16 GB, **Android 10, userspace 32 bits** (`armeabi-v7a`).
@@ -46,6 +47,17 @@ Se você tem a mesma caixa (ou outra com o mesmo SoC), os documentos e os limite
 4. Abra "Painel Time" no menu da TV. Desinstalar: `adb uninstall br.local.tvpainel`.
 
 O painel em si (Pixel Agents) **não faz parte deste repositório**.
+
+## Reiniciar os painéis depois de uma mudança
+O script `reiniciar-paineis.sh` faz o build do Pixel Agents, reinicia o painel no PC, limpa o cache e reabre o app na TV e abre uma aba nova do painel no PC, sem cache.
+
+```
+PIXEL_AGENTS_DIR=/caminho/do/pixel-agents TV=<ip-da-caixa>:5555 ./reiniciar-paineis.sh
+```
+
+- `PIXEL_AGENTS_DIR` é obrigatória. `PORT` vale 3100 por padrão. `TV` é opcional: sem ela, o script usa o aparelho adb padrão, ou pula a TV se não houver nenhum.
+- `pm clear` apaga só os dados do app na TV. O volume e o clima do rádio voltam ao padrão.
+- O visual do escritório (`~/.pixel-agents/layout.json` e outros arquivos da mesma pasta) fica no PC e não é tocado. Ainda assim, faça backup de `~/.pixel-agents` antes de mudanças.
 
 ## Estado das provas
 Cada afirmação nos documentos tem uma coluna de prova: ✔ reproduzido de novo por quem escreveu, ◐ medição coletada e não repetida, *ext* conhecimento externo. Leia os números como medições de um único aparelho, não como garantia.
